@@ -1,0 +1,258 @@
+/* Reset default browser margins/padding */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "trebuchet ms", serif;
+  }
+  
+
+  /* Full-width hero background */
+.hero-section {
+  background-color: #263e46;
+  color:white;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  margin: 0;               /* ensure section spans full width */
+}
+
+/* Make inner container span full viewport width so children can go to edges */
+.hero-inner {
+  display: flex;
+  justify-content: space-between; /* push items to left & right edges */
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  /* No max-width and no horizontal padding so items can touch viewport edges */
+}
+
+/* Left heading flush to left edge */
+.hero-left {
+  font-size: 2.5rem;
+  margin: 0;
+  margin-left:110px;
+  padding-left: 0;
+}
+
+/* Right paragraph flush to right edge */
+.hero-right {
+  font-size: 1.2rem;
+  margin: 0;
+  padding-right: 0;
+  margin-right:50px;
+  text-align: right;
+  max-width: 60%;   /* limits text width so it doesn't overflow; adjust if needed */
+  white-space: normal;
+}
+
+/* Responsive: stack on small screens */
+@media (max-width: 720px) {
+  .hero-inner {
+    flex-direction: column;
+    gap: 16px;
+    padding-left: 16px;
+    padding-right: 16px;
+    align-items: flex-start;
+  }
+  .hero-right {
+    text-align: left;
+    max-width: 100%;
+  }
+}
+
+
+
+/* Stacked form animation */
+.stackedForm {
+  --form-btn-color-3: #d8f7de;
+  --form-btn-color-2: #c2f3ca;
+  --form-btn-color-1: #9beb98;
+  --form-btn-color: #12a422;
+  --form-btn-active-color: #21f438;
+  --form-rotation: rotate3d(0, 1, 0, 180deg);
+  --form-text-padding-left: 10px;
+}
+
+.stackedForm {
+  transform: var(--form-rotation);
+}
+
+.stackedForm .input,
+.stackedForm button {
+  width: 100%;
+  height: 40px;
+  position: relative;
+  padding: 10px;
+  border: 0.1px solid var(--form-btn-active-color);
+}
+
+.stackedForm button {
+  background: var(--form-btn-color);
+  border: none;
+}
+
+.stackedForm button span {
+  display: block;
+  transform: var(--form-rotation);
+}
+
+.stackedForm .wrapper {
+  position: relative;
+  transform: skewY(-14deg);
+}
+
+.stackedForm .wrapper li,
+.stackedForm button {
+  position: relative;
+  list-style: none;
+  width: 200px;
+  z-index: var(--i);
+  transition: 0.3s;
+  color: white;
+}
+
+.stackedForm .wrapper li::before,
+.stackedForm button::before {
+  position: absolute;
+  content: "";
+  background: var(--form-btn-color);
+  top: 0;
+  left: -40px;
+  width: 40px;
+  height: 40px;
+  transform-origin: right;
+  transform: skewY(45deg);
+  transition: 0.3s;
+}
+
+.stackedForm .wrapper li::after,
+.stackedForm button::after {
+  position: absolute;
+  content: "";
+  background: var(--form-btn-color);
+  width: 200px;
+  height: 40px;
+  top: -40px;
+  left: 0;
+  transform-origin: bottom;
+  transform: skewX(45deg);
+  transition: 0.3s;
+}
+
+.stackedForm .wrapper li:nth-child(1)::after,
+.stackedForm .wrapper li:nth-child(1)::before {
+  background-color: var(--form-btn-color-3);
+}
+
+.stackedForm .wrapper li:nth-child(2)::after,
+.stackedForm .wrapper li:nth-child(2)::before {
+  background-color: var(--form-btn-color-2);
+}
+
+.stackedForm .wrapper li:nth-child(3)::after,
+.stackedForm .wrapper li:nth-child(3)::before {
+  background-color: var(--form-btn-color-1);
+}
+
+.stackedForm li .input {
+  outline: none;
+  border: none;
+  padding-left: var(--form-text-padding-left);
+  width: calc(100%);
+  color: black;
+  transform: var(--form-rotation);
+}
+
+.stackedForm li .input::placeholder {
+  color: black;
+}
+
+.stackedForm .wrapper li:hover,
+.stackedForm button:hover,
+.stackedForm .wrapper li:has(input:focus),
+.stackedForm button:focus {
+  transform: translateX(-20px);
+}
+
+.stackedForm button:hover,
+.stackedForm button:hover::before,
+.stackedForm button:hover::after,
+.stackedForm button:focus,
+.stackedForm button:focus::before,
+.stackedForm button:focus::after {
+  background: var(--form-btn-active-color);
+}
+
+.stackedForm button:active {
+  transform: translateX(0px);
+}
+
+
+
+
+
+
+
+
+/* From Uiverse.io by vinodjangid07 */
+.faq-button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(204, 224, 213, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.151);
+  position: relative;
+}
+.faq-button svg {
+  height: 1.5em;
+  fill: black;
+}
+.faq-button:hover svg {
+  animation: jello-vertical 0.7s both;
+}
+@keyframes jello-vertical {
+  0% { transform: scale3d(1,1,1); }
+  30% { transform: scale3d(0.75,1.25,1); }
+  40% { transform: scale3d(1.25,0.75,1); }
+  50% { transform: scale3d(0.85,1.15,1); }
+  65% { transform: scale3d(1.05,0.95,1); }
+  75% { transform: scale3d(0.95,1.05,1); }
+  100% { transform: scale3d(1,1,1); }
+}
+
+.tooltip {
+  position: absolute;
+  top: -20px;
+  opacity: 0;
+  background-color: rgba(204, 224, 213, 1);
+  color: black;
+  padding: 5px 10px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition-duration: 0.2s;
+  pointer-events: none;
+  letter-spacing: 0.5px;
+}
+
+.tooltip::before {
+  position: absolute;
+  content: "";
+  width: 10px;
+  height: 10px;
+  background-color: rgba(204, 224, 213, 1);
+  transform: rotate(45deg);
+  bottom: -15%;
+  transition-duration: 0.3s;
+}
+
+.faq-button:hover .tooltip {
+  top: -40px;
+  opacity: 1;
+  transition-duration: 0.3s;
+}

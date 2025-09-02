@@ -1,0 +1,191 @@
+/* From Uiverse.io by Prakhar227 */
+.orange {
+    color: #caf438;
+  }
+  
+.form-container {
+  max-width: 400px;   
+  margin: 30px;
+  background-color: rgba(0, 25, 37, 0.8); /* adjust 0.85 for transparency */
+  padding: 30px;
+  border-left: 5px solid #E2CECF;
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - 20px),
+    calc(100% - 20px) 100%,
+    0 100%
+  );
+
+  transform: scale(1.3);  
+  transform-origin: center; /* keep it centered */
+}
+
+  
+  
+  .heading {
+    display: block;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+  }
+  .c1 {
+    display: block;
+    color: #E2CECF;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+  
+  .c2 {
+    display: block;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+  
+  .form-container .form .input {
+    color: #87a4b6;
+    width: 100%;
+    background-color: #002733;
+    border: none;
+    outline: none;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    transition: all 0.2s ease-in-out;
+    border-left: 1px solid transparent;
+  }
+  
+  .form-container .form .input:focus {
+    border-left: 5px solid #E2CECF;
+  }
+  
+  .form-container .form .textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    outline: none;
+    background-color: #013747;
+    color: #E2CECF;
+    font-weight: bold;
+    resize: none;
+    max-height: 150px;
+    margin-bottom: 20px;
+    border-left: 1px solid transparent;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .form-container .form .textarea:focus {
+    border-left: 5px solid #E2CECF;
+  }
+
+  /* From Uiverse.io by Ali-Tahmazi99 */
+.send-button {
+  display: inline-block;
+  width: 150px;
+  height: 50px;
+  border-radius: 10px;
+  border: 1px solid #E2CECF;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.5s ease-in;
+  z-index: 1;
+  background-color: #E2CECF;
+  cursor: pointer;
+}
+
+.send-button::before,
+.send-button::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: 0;
+  height: 100%;
+  transform: skew(15deg);
+  transition: all 0.5s;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.send-button::before {
+  left: -10px;
+  background: #482830;
+}
+
+.send-button::after {
+  right: -10px;
+  background: #484028;
+}
+
+.send-button:hover::before,
+.send-button:hover::after {
+  width: 58%;
+}
+
+.send-button:hover span {
+  color: #ffffff;
+  transition: 0.3s;
+}
+
+.send-button span {
+  color: #03045e;
+  font-size: 18px;
+  transition: all 0.3s ease-in;
+}
+
+
+
+
+
+
+
+/* Hearing Test Button */
+.hearing-test-button {
+  position: relative;
+  overflow: hidden;
+  height: 3rem;
+  padding: 0 2rem;
+  border-radius: 1.5rem;
+  background: #E2CECF;
+  background-size: 400%;
+  color: black;
+  border: none;
+  cursor: pointer;
+  font-size:20px;
+}
+
+.hearing-test-button:hover::before {
+  transform: scaleX(1);
+}
+
+.hearing-test-button-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hearing-test-button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  width: 100%;
+  height: inherit;
+  border-radius: inherit;
+  background: linear-gradient(
+    82.3deg,
+    rgba(204, 224, 213, 1) 10.8%,
+    rgba(204, 224, 213, 1) 94.3%
+  );
+  
+  transition: all 0.475s;
+}
+
+
+
+
+
